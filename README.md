@@ -37,13 +37,6 @@ class DipakKumar:
         return "Let's build something great together."
 ```
 
-## 📍 About Me
-
-I'm a third-year Computer Science student at **SRM Institute of Science and Technology**, maintaining a **CGPA of 8.87/10**. My work sits at the intersection of **backend engineering** and **generative AI** — designing systems where large language models don't just chat, but actually make decisions inside real pipelines.
-
-I recently wrapped up a **Technology Internship at Omega Healthcare Management Services**, where I built a multi-agent LLM system that automates healthcare insurance claim triage — taking a process that used to need manual review and routing it through validation, classification, and decision stages on its own.
-
-I'm now looking for a **Software Development Internship** where I can put my grounding in **Data Structures & Algorithms, System Design, and Generative AI** to work on real engineering problems.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=3&section=header" width="100%"/>
 
@@ -64,25 +57,6 @@ I'm now looking for a **Software Development Internship** where I can put my gro
 </tr>
 </table>
 
-### 🔄 How the Claims Pipeline Works
-
-```mermaid
-flowchart LR
-    A[📊 Denied Claims<br/>Excel Data] --> B[✅ Validation Agent]
-    B --> C[🏷️ Classification Agent]
-    C --> D[⚖️ Decision Agent]
-    D --> E[🛠️ Remediation<br/>Recommendation]
-    E --> F[🤖 Google Gemini]
-    F --> G[📄 PDF Appeal Letter]
-
-    style A fill:#302b63,stroke:#A78BFA,color:#fff
-    style B fill:#24243e,stroke:#A78BFA,color:#fff
-    style C fill:#24243e,stroke:#A78BFA,color:#fff
-    style D fill:#24243e,stroke:#A78BFA,color:#fff
-    style E fill:#302b63,stroke:#A78BFA,color:#fff
-    style F fill:#4B0082,stroke:#A78BFA,color:#fff
-    style G fill:#166534,stroke:#22c55e,color:#fff
-```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=3&section=header" width="100%"/>
 
@@ -171,15 +145,7 @@ A cross-platform desktop OCR application supporting PNG, JPG, JPEG, and WEBP wit
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=3&section=header" width="100%"/>
 
-## 🏆 Achievements & Certifications
 
-- 🎓 **CGPA 8.87/10** — B.Tech Computer Science, SRMIST (2024–2028)
-- 🧠 **Evaluation and Light Customization of LLMs** — NVIDIA
-- 💼 **Software Engineering Job Simulation** — J.P. Morgan (Forage)
-- 🗄️ **SQL Analytics and Business Intelligence on Databricks** — Databricks
-- ☕ **Programming in Java** — NPTEL & IIT
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=3&section=header" width="100%"/>
 
 ## 📊 GitHub Analytics
 
