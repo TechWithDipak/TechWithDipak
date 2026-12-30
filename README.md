@@ -66,44 +66,53 @@ class DipakKumar:
 <tr>
 <td width="50%" valign="top">
 
-### 🩺 [Claims Denial & Appeals Engine](https://github.com/TechWithDipak)
-A sequential **LangChain multi-agent pipeline** that reads denied insurance claims from Excel data, moves them through multiple analysis stages, and recommends targeted remediation actions — then uses **Google Gemini** to auto-generate print-ready PDF appeal letters, cutting manual drafting time significantly.
+### 🩺 [Healthcare Claims Appeals Engine](https://github.com/TechWithDipak/Healthcare-Claims-Denial-Management-Appeals-Engine)
 
-**Why it matters:** turns a multi-step manual claims workflow into an autonomous agent pipeline, end-to-end from raw claim data to a ready-to-send document.
+A **LangChain multi-agent pipeline** that analyzes denied healthcare claims from Excel data, evaluates remediation actions, and uses **Google Gemini** to generate print-ready PDF appeal letters.
+
+**Why it matters:** Converts a complex, manual claims-review workflow into an end-to-end automated pipeline.
 
 <img src="https://skillicons.dev/icons?i=py&theme=dark" height="32"/> `LangChain` `Google Gemini`
 
 </td>
 <td width="50%" valign="top">
 
-### ⚡ [DropSure — AI Parametric Insurance](https://github.com/TechWithDipak)
-Built the **Node.js backend engine** and 3 third-party API integrations (weather, traffic, payments) for a 5-member hackathon team's parametric insurance PWA for Q-commerce delivery riders. Rule-based payout logic auto-triggers claim-free payouts within **5 minutes** when live risk thresholds are breached.
+### 📷 [AuditLens — Fraud Investigation Copilot](https://github.com/TechWithDipak/-AuditLens-Financial-Anomaly-Fraud-Investigation-Copilot)
 
-**Why it matters:** real-time, no-paperwork insurance — payouts decided by live data instead of claims adjusters.
+A web-based decision-support platform that validates transaction data, applies anomaly detection and supervised fraud scoring, generates explainable evidence, and retrieves relevant regulatory policies.
 
-<img src="https://skillicons.dev/icons?i=nodejs,py&theme=dark" height="32"/> `REST APIs`
+**Why it matters:** Helps compliance analysts investigate suspicious transactions while keeping the reasoning behind each finding visible and traceable.
+
+<img src="https://skillicons.dev/icons?i=py&theme=dark" height="32"/> `Machine Learning` `Flask`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🖼️ [OCR Scanner](https://github.com/TechWithDipak/OCR-Scanner)
-A cross-platform desktop OCR application supporting PNG, JPG, JPEG, and WEBP with a drag-and-drop interface. The 15–20MB OCR model loads and runs on a background thread, so the UI never freezes while text is being extracted.
+### 🅿️ [Parking Management System](https://github.com/TechWithDipak/Parking-system)
 
-**Why it matters:** careful attention to UX under the hood — async architecture solving a real performance problem, not just a feature checklist.
+A full-stack parking management application for tracking vehicle entry and exit, multiple parking zones, real-time slot availability, automated fee calculation, customer records, and role-based access.
 
-<img src="https://skillicons.dev/icons?i=py,qt&theme=dark" height="32"/> `PySide6` `EasyOCR`
+**Why it matters:** Demonstrates a complete operational system with database management, business rules, and practical administrative workflows.
+
+<img src="https://skillicons.dev/icons?i=java&theme=dark" height="32"/> `Full-Stack` `Database`
 
 </td>
 <td width="50%" valign="top">
 
-### 🧩 More Noteworthy Builds
-- **[Attendance Management System](https://github.com/TechWithDipak/Attendance-management-system)** — Java backend automating attendance tracking with core OOP principles
-- **[Maze Solver — Bidirectional Search](https://maze-solver-bidirectional-search.vercel.app)** — Interactive visualization of bidirectional search pathfinding
-- **[Parking Management System](https://parking-system-alpha-seven.vercel.app)** — Python system modeling slot allocation & fee computation
-- **[Instagram Reels Enhancer](https://github.com/TechWithDipak/Instagram-Reels-Enhancer)** — Chrome extension adding Theater Mode, rotation & gestures to Reels
-- **[Aura Start Page](https://github.com/TechWithDipak/Aura-start-page)** — macOS-inspired glassmorphism browser start page
+### 📋 [Attendance Management System](https://github.com/TechWithDipak/Attendance-management-system)
+
+A Java desktop application that automates attendance through QR codes. Teachers create sessions, students mark attendance by scanning QR codes, and records are stored securely with Excel export support.
+
+**Why it matters:** Replaces repetitive manual attendance recording with a fast, structured, and database-backed workflow.
+
+<img src="https://skillicons.dev/icons?i=java&theme=dark" height="32"/> `QR Codes` `Database`
+
+</td>
+</tr>
+</table>
+
 
 </td>
 </tr>
